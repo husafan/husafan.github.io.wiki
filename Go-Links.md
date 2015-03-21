@@ -8,6 +8,10 @@ Once your environment has been installed, you should go through the following tu
 
 [How to Write Go Code](https://golang.org/doc/code.html)
 
+The Effective Go page contains documentation on how to write Go code, such as proper naming conventions, the best way to use control flows, etc.
+
+[Effective Go](https://golang.org/doc/effective_go.html)
+
 ### A tutorial on configuring Emacs for Go development.
 
 By following these steps, Emacs can be configured to have Go syntax highlighting, code jumping, auto-formatting and code-completion.
