@@ -1,8 +1,8 @@
 # Writing code in Go
 
-* (Configuring Go)[#Configuring Go]
-* (Setting up a Workspace)[#Setting up a Workspace]
-* (Proper Go Formatting and Usage)[#Proper Go Formatting and Usage]
+* [Configuring Go](#Configuring Go)
+* [Setting up a Workspace](#Setting up a Workspace)
+* [Proper Go Formatting and Usage](#Proper Go Formatting and Usage)
 
 ### Configuring Go
 The following link contains instructions on configuring Go on your system. Personally, I have OS X 10.10, so I can't speak to your experience on other machines, but the steps worked wonderfully for me. One gotcha: make sure any previous installation of Go is uninstalled. For instance, if you ever installed Go from a binary, be sure to delete it from /usr/local/go or wherever it installed to.
