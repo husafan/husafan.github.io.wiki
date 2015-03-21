@@ -3,6 +3,7 @@
 * [Configuring Go](#configuring-go)
 * [Setting up a Workspace](#setting-up-a-workspace)
 * [Proper Go Formatting and Usage](#proper-go-formatting-and-usage)
+* [A Tutorial on Configuring Emacs for Go](#a-tutorial-on-configuring-emacs-for-go)
 
 ### Configuring Go
 The following link contains instructions on configuring Go on your system. Personally, I have OS X 10.10, so I can't speak to your experience on other machines, but the steps worked wonderfully for me. One gotcha: make sure any previous installation of Go is uninstalled. For instance, if you ever installed Go from a binary, be sure to delete it from /usr/local/go or wherever it installed to.
@@ -19,7 +20,7 @@ The Effective Go page contains documentation on how to write Go code, such as pr
 
 [Effective Go](https://golang.org/doc/effective_go.html)
 
-### A tutorial on configuring Emacs for Go development.
+### A Tutorial on Configuring Emacs for Go
 
 By following these steps, Emacs can be configured to have Go syntax highlighting, code jumping, auto-formatting and code-completion.
 
