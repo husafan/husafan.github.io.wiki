@@ -1,3 +1,13 @@
+### Writing code in Go
+
+The following link contains instructions on configuring Go on your system. Personally, I have OS X 10.10, so I can't speak to your experience on other machines, but the steps worked wonderfully for me. One gotcha: make sure any previous installation of Go is uninstalled. For instance, if you ever installed Go from a binary, be sure to delete it from /usr/local/go or wherever it installed to.
+
+[Installing Go from source](https://golang.org/doc/install/source)
+
+Once your environment has been installed, you should go through the following tutorial to set up a Go workspace on your machine.
+
+[How to Write Go Code](https://golang.org/doc/code.html)
+
 ### A tutorial on configuring Emacs for Go development.
 
 By following these steps, Emacs can be configured to have Go syntax highlighting, code jumping, auto-formatting and code-completion.
