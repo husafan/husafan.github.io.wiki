@@ -1,5 +1,6 @@
 # A page to document useful HTML 5 links and tutorials.
 
+* [RIFF (Wav) File Format](http://www.digitalpreservation.gov/formats/fdd/fdd000025.shtml)
 * [Inside MP3](#inside-mp3)
 * [An HTML5 Radio Player](#an-html5-radio-player)
 
