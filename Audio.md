@@ -5,8 +5,8 @@
 
 ### Inside MP3
 
-1 A very detailed walkthrough of the MP3 codec: [Inside the MP3 Code](http://www.mp3-converter.com/mp3codec/).
-2 A walkthrough for writing an MP3 decoder: [Let's build an MP3-decoder!](http://blog.bjrn.se/2008/10/lets-build-mp3-decoder.html).
+1. A very detailed walkthrough of the MP3 codec: [Inside the MP3 Code](http://www.mp3-converter.com/mp3codec/).
+2. A walkthrough for writing an MP3 decoder: [Let's build an MP3-decoder!](http://blog.bjrn.se/2008/10/lets-build-mp3-decoder.html).
 
 ### An HTML5 Radio Player
 
