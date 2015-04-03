@@ -4,8 +4,20 @@
 * [Setting up a Workspace](#setting-up-a-workspace)
 * [Proper Go Formatting and Usage](#proper-go-formatting-and-usage)
 * [A Tutorial on Configuring Emacs for Go](#a-tutorial-on-configuring-emacs-for-go)
+
+***
+
+# Effective Go
+
+* [Effective Go (ext)](https://golang.org/doc/effective_go.html#composite_literals)
 * [Go Testing Library Testify](#go-testing-library-testify)
 * [Go Best Practices](#go-best-practices)
+
+***
+
+# Basics
+
+* [Strings, bytes, runes and characters in Go (ext)](https://blog.golang.org/strings)
 
 ### Configuring Go
 The following link contains instructions on configuring Go on your system. Personally, I have OS X 10.10, so I can't speak to your experience on other machines, but the steps worked wonderfully for me. One gotcha: make sure any previous installation of Go is uninstalled. For instance, if you ever installed Go from a binary, be sure to delete it from /usr/local/go or wherever it installed to.
