@@ -4,6 +4,7 @@
 * [Setting up a Workspace](#setting-up-a-workspace)
 * [Proper Go Formatting and Usage](#proper-go-formatting-and-usage)
 * [A Tutorial on Configuring Emacs for Go](#a-tutorial-on-configuring-emacs-for-go)
+* [Debugging Go Using GDB (ext)] (http://golang.org/doc/gdb)
 
 ***
 
