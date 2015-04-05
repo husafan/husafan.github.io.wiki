@@ -13,6 +13,7 @@
 * [Effective Go (ext)](https://golang.org/doc/effective_go.html#composite_literals)
 * [Go Testing Library Testify](#go-testing-library-testify)
 * [Go Best Practices](#go-best-practices)
+* [Slice Tricks (Vector-esque slices)(ext)](https://code.google.com/p/go-wiki/wiki/SliceTricks)
 
 ***
 
