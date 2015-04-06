@@ -60,7 +60,9 @@ This section serves as a compilation of links to different "best-practices" arti
 ### Why Go Does Not Need Generics
 
 It may appear that Go has issues when it comes to collections since collection types are not automatically up-cast. For instance, the following is a compile error:
+
 `
     var collection map[interface{}]uint8 = make(map[uint8]uint8)
 `
+
 This means that you cannot define a struct with a "generic" map type, and initialize it to a specific type inside a constructor. However, there is an elegant solution in the use of interfaces as [described in this article](http://blog.jonathanoliver.com/golang-has-generics/).
