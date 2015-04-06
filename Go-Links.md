@@ -14,6 +14,7 @@
 * [Go Testing Library Testify](#go-testing-library-testify)
 * [Go Best Practices](#go-best-practices)
 * [Slice Tricks (Vector-esque slices)(ext)](https://code.google.com/p/go-wiki/wiki/SliceTricks)
+* [A Good Blog Primer on Interfaces (ext)](http://jordanorelli.com/post/32665860244/how-to-use-interfaces-in-go)
 
 ***
 
