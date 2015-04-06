@@ -15,6 +15,7 @@
 * [Go Best Practices](#go-best-practices)
 * [Slice Tricks (Vector-esque slices)(ext)](https://code.google.com/p/go-wiki/wiki/SliceTricks)
 * [A Good Blog Primer on Interfaces (ext)](http://jordanorelli.com/post/32665860244/how-to-use-interfaces-in-go)
+* [No Need for Generics](#why-go-does-not-need-generics)
 
 ***
 
@@ -55,3 +56,9 @@ This section serves as a compilation of links to different "best-practices" arti
   * [Resources for new Go programmers](http://dave.cheney.net/resources-for-new-go-programmers)
   * [Go Best Practices at SoundCloud](http://peter.bourgon.org/go-in-production/)
   * [Go Best Practices at Gobot](http://matt.aimonetti.net/posts/2014/04/28/refactoring-go-code/)
+
+### Why Go Does Not Need Generics
+
+It may appear that Go has issues when it comes to collections since collection types are not automatically up-cast. For instance, the following is a compile error:
+    var collection map[interface{}]uint8 = make(map[uint8]uint8)
+This means that you cannot define a struct with a "generic" map type, and initialize it to a specific type inside a constructor. However, there is an elegant solution in the use of interfaces as [described in this article](http://blog.jonathanoliver.com/golang-has-generics/).
