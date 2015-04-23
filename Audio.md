@@ -14,3 +14,11 @@
 This article, written by Opera developers, discusses the creation of a streaming radio player using only the HTML 5 audio element. The <audio> tag is one of the newer HTML 5 additions and the code is very experimental.
 
 [An HTML5 <audio> Radio Player](https://dev.opera.com/articles/html5-audio-radio-player/)
+
+### Auto-Generated Music Links
+
+1. A PDF describing the use of Markov models, genetic algorithms and power laws to generate music. [Monterey Mirror](http://www.cs.cofc.edu/~manaris/publications/CEC2011.ECMusic.MontereyMirror.pdf)
+2. A two post blog series describing one engineer's efforts to generate music. [Post One](http://www.vikparuchuri.com/blog/evolve-your-own-beats-automatically-generating-music/) [Post Two](http://www.vikparuchuri.com/blog/evolve-your-own-beats-automatically-generating-music/)
+3. A [research paper](https://urresearch.rochester.edu/institutionalPublicationPublicView.action?institutionalItemId=1395) from the University of Rochester on using Markov models to generate music.
+4. [Generative Models of Music for Style Imitation and Composer Recognition](http://www.cs.sun.ac.za/rw778/files/2011/11/j_buys_hons_report_2011.pdf)
+5. An entire [lab course](http://peabody.sapp.org/class/dmp2/lab/) on digital music generation.
