@@ -2,12 +2,18 @@
 
 * [RIFF (Wav) File Format (external link)](http://www.digitalpreservation.gov/formats/fdd/fdd000025.shtml)
 * [Inside MP3](#inside-mp3)
+* [Midi](#midi)
 * [An HTML5 Radio Player](#an-html5-radio-player)
+* [Auto-Generated Music Links](#auto-generated-music-links)
 
 ### Inside MP3
 
 1. A very detailed walkthrough of the MP3 codec: [Inside the MP3 Code](http://www.mp3-converter.com/mp3codec/).
 2. A walkthrough for writing an MP3 decoder: [Let's build an MP3-decoder!](http://blog.bjrn.se/2008/10/lets-build-mp3-decoder.html).
+
+### Midi
+
+* [Outline of the Standard MIDI File Structure](http://www.ccarh.org/courses/253/handout/smf/)
 
 ### An HTML5 Radio Player
 
