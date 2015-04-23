@@ -8,12 +8,13 @@
 
 ### Inside MP3
 
-1. A very detailed walkthrough of the MP3 codec: [Inside the MP3 Code](http://www.mp3-converter.com/mp3codec/).
-2. A walkthrough for writing an MP3 decoder: [Let's build an MP3-decoder!](http://blog.bjrn.se/2008/10/lets-build-mp3-decoder.html).
+* A very detailed walkthrough of the MP3 codec: [Inside the MP3 Code](http://www.mp3-converter.com/mp3codec/).
+* A walkthrough for writing an MP3 decoder: [Let's build an MP3-decoder!](http://blog.bjrn.se/2008/10/lets-build-mp3-decoder.html).
 
 ### Midi
 
 * [Outline of the Standard MIDI File Structure](http://www.ccarh.org/courses/253/handout/smf/)
+* [Standard MIDI-File Format Spec. 1.1, updated](http://www.music.mcgill.ca/~ich/classes/mumt306/StandardMIDIfileformat.html)
 
 ### An HTML5 Radio Player
 
